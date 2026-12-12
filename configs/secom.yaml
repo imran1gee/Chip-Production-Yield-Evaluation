@@ -1,0 +1,18 @@
+dataset: secom
+seed: 42
+raw_dir: data/raw/secom
+processed_dir: data/processed/secom
+
+# Contract checked by the loader. Confirm against the UCI page on first download.
+expected_rows: 1567
+expected_features: 590
+expected_fails: 104
+
+sources:
+  - name: secom_archive
+    url: https://archive.ics.uci.edu/static/public/179/secom.zip
+    filename: secom.zip
+    extract: true
+    # Pin after the first verified download. Left null means the hash is recorded and a warning is logged.
+    sha256: eea568baf3c2229096d7d294cf0b096b5502bd96d92c0b80a65b84714059be8e
+    manual_instructions: null

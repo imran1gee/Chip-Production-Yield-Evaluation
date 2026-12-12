@@ -1,0 +1,32 @@
+{
+  "n_lots": 1567,
+  "n_fails": 104,
+  "baseline_cutoff": "2008-09-12T05:55:00",
+  "n_evaluation_lots": 767,
+  "features_total": 590,
+  "features_kept_by_quality": 442,
+  "features_screened": 436,
+  "features_skipped": {
+    "Baseline sigma is zero or undefined": 6
+  },
+  "features_drifting": 25,
+  "features_tested_for_association": 411,
+  "fails_used_in_association": 104,
+  "permutations": 500,
+  "features_q_below_0_05": 8,
+  "features_p_fwer_below_0_05": 2,
+  "features_q_below_0_05_and_direction_stable": 6,
+  "candidate_features": [
+    "f510",
+    "f477",
+    "f205",
+    "f033",
+    "f341",
+    "f021"
+  ],
+  "top_feature": "f059",
+  "top_auc": 0.6920402314032121,
+  "top_q_value": 2.3339201195544547e-08,
+  "top_p_fwer": 0.001996007984031936,
+  "top_direction_stable": false
+}

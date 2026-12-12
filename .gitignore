@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data is never committed. Raw files are re-downloaded and verified by checksum.
+data/raw/
+data/interim/
+data/processed/
+*.part

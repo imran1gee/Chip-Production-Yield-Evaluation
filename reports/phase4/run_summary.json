@@ -1,0 +1,20 @@
+{
+  "fold_stability": {
+    "k10": {
+      "k": 10,
+      "mean_jaccard_real": 0.5076839826839826,
+      "mean_jaccard_placebo": 0.30236040662124253,
+      "n_folds": 5
+    },
+    "k20": {
+      "k": 20,
+      "mean_jaccard_real": 0.48093450651848874,
+      "mean_jaccard_placebo": 0.3362053782428022,
+      "n_folds": 5
+    }
+  },
+  "n_features": 442,
+  "n_correlation_groups": 240,
+  "n_groups_size_gt_1": 101,
+  "largest_group_size": 18
+}

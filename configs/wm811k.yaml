@@ -1,0 +1,18 @@
+dataset: wm811k
+seed: 42
+raw_dir: data/raw/wm811k
+processed_dir: data/processed/wm811k
+
+# Expected values to confirm after the first load in Phase 5.
+expected_rows: 811457
+
+sources:
+  - name: wm811k_pickle
+    url: null
+    filename: LSWMD.pkl
+    extract: false
+    sha256: null
+    manual_instructions: >
+      WM-811K is distributed through Kaggle (dataset slug: qingyi/wm811k-wafer-map).
+      Download the dataset from Kaggle, unzip archive.zip, and place LSWMD.pkl in data/raw/wm811k/.
+      See README.md, section "Data".

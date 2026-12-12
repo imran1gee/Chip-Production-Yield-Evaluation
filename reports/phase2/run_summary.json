@@ -1,0 +1,18 @@
+{
+  "baseline_passing_lots": 731,
+  "features_in_model": 436,
+  "parallel_analysis_components": 65,
+  "explained_variance_ratio_total": 0.9239398730539715,
+  "t2_limit_alpha_0_01": 649.4399955844958,
+  "q_limit_alpha_0_01": 475.80064068755973,
+  "evaluation": {
+    "auc_t2": 0.41307572209211557,
+    "auc_q": 0.47576112412177984,
+    "alarm_rate_t2_pass": 0.01366120218579235,
+    "alarm_rate_q_pass": 0.4098360655737705,
+    "alarm_rate_t2_fail": 0.0,
+    "alarm_rate_q_fail": 0.37142857142857144,
+    "n_components": 65.0
+  },
+  "best_single_sensor_auc_phase1": 0.6920402314032121
+}
